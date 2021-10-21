@@ -1,10 +1,10 @@
-# EasyTemplateCore
-
+**EasyTemplateCore**
+***********************
 An Open Source and Simple Web Application Framework for ASP.NET Core Based on MicroServices 
 
 IDE : VSCode ( Installed extensions : ms-dotnettools.csharp, ms-azuretools.vscode-docker)
 
-## Table Of Content
+Table Of Content:
 
 * [Asp.net core](https://github.com/MohsenM01/EasyTemplateCore#aspnet-core)
 * [ORM : Entity Framework Core](https://github.com/MohsenM01/EasyTemplateCore#orm--entity-framework-core)
